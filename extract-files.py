@@ -30,7 +30,7 @@ from extract_utils.utils import (
 namespace_imports = [
     'vendor/motorola/sm7435-common',
     'hardware/motorola',
-    'hardware/qcom-caf/sm8450',
+    'hardware/qcom-caf/sm8450-6.6',
     'vendor/qcom/opensource/commonsys-intf/display',
 ]
 
@@ -62,10 +62,6 @@ def blob_fixup_graphic_buffer_size(
 
 
 blob_fixups: blob_fixups_user_type = {
-    'vendor/lib64/libcamximageformatutils.so': blob_fixup().replace_needed(
-        'vendor.qti.hardware.display.config-V2-ndk_platform.so',
-        'vendor.qti.hardware.display.config-V2-ndk.so',
-    ),
     (
         'vendor/lib64/camera/components/com.vidhance.node.ica.so',
         'vendor/lib64/camera/components/com.vidhance.node.processing.so',
@@ -76,21 +72,8 @@ blob_fixups: blob_fixups_user_type = {
             '_ZN7android13GraphicBufferC1EPK13native_handleNS0_16HandleWrapMethodEjjijmj',
         ],
     ),
-    (
-        'vendor/bin/hw/vendor.qti.camera.provider@2.7-service_64',
-        'vendor/lib64/camx.device@3.4-ext-impl.so',
-        'vendor/lib64/camx.device@3.5-ext-impl.so',
-        'vendor/lib64/camx.device@3.6-ext-impl.so',
-        'vendor/lib64/camx.provider@2.4-external.so',
-        'vendor/lib64/camx.provider@2.4-impl.so',
-        'vendor/lib64/camx.provider@2.4-legacy.so',
-        'vendor/lib64/camx.provider@2.5-external.so',
-        'vendor/lib64/camx.provider@2.5-legacy.so',
-        'vendor/lib64/camx.provider@2.6-legacy.so',
-        'vendor/lib64/camx.provider@2.7-legacy.so',
-    ): blob_fixup().replace_needed(
-        'libtinyxml2.so', 'libtinyxml2-v34.so'
-    ),
+    ('vendor/lib64/libcamximageformatutils.so','vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so'): blob_fixup()
+        .remove_needed('android.hardware.graphics.allocator-V1-ndk.so'),
 }
 
 extract_fns: extract_fns_user_type = {

@@ -18,9 +18,15 @@ vendor/etc/acdbdata/parrot_qrd/QRD_parrot_sku1_workspaceFileXml.qwsp
 # Audio firmware
 vendor/firmware/aw882xx_acf.bin
 
+# Camera - from W1VAS36.62-22-16-1-18
+vendor/bin/hw/vendor.qti.camera.provider-service_64|f2566187feed4d735b9350aeb7290ad467359116
+vendor/etc/init/vendor.qti.camera.provider-service_64.rc|531605853ca6718b3ed7e35fadc088dffa700e91
+vendor/etc/vintf/manifest/com.motorola.hardware.camera.postprocess-impl.xml|42da30a9ae8afa1e9ac40f551b58ce031e2b3167
+vendor/etc/vintf/manifest/vendor.qti.camera.provider.xml|a9c4f3de3f7d8b0841d75e2d1940dd5503c36892
+vendor/lib64/com.motorola.hardware.camera.postprocess-V1-ndk.so|a145ac4cf575327b2e9a173d8e9d4c60cf0c3136
+vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so|375be0299a65e1f6043cdf507f605ee8b94da103|3a177549b77165bbe7c9e5c1ab8afad1037a8c42
+
 # Camera
-vendor/bin/hw/vendor.qti.camera.provider@2.7-service_64
-vendor/etc/init/vendor.qti.camera.provider@2.7-service_64.rc
 vendor/lib64/camera/arcsoft_dc_calibration_u.bin
 vendor/lib64/camera/fdconfigpreview.bin
 vendor/lib64/camera/fdconfigpreviewlite.bin
@@ -104,25 +110,13 @@ vendor/lib64/libtfestriping.so
 vendor/lib64/libubifocus.so
 vendor/lib64/libvideoml.so
 vendor/lib64/libvidhance.so
-vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
+
+# Camera - camx - from W1VAS36.62-22-16-1-18
+vendor/lib64/camx.device-impl.so|ca5a84ecff4add9648667e08cc5aa68b345c8e97
+vendor/lib64/camx.provider-impl.so|01fc6010fdf5c14426d26c4145f51112c56c1ed9
+vendor/lib64/libcamximageformatutils.so|333718d47508dfccae684af7ee3e50f2d406df5b|88e7394cbb97b7f0291e4a079422bd264bf8bd76
 
 # Camera - camx
-vendor/lib64/camx.device@3.2-impl.so
-vendor/lib64/camx.device@3.3-impl.so
-vendor/lib64/camx.device@3.4-ext-impl.so
-vendor/lib64/camx.device@3.4-impl.so
-vendor/lib64/camx.device@3.5-ext-impl.so
-vendor/lib64/camx.device@3.5-impl.so
-vendor/lib64/camx.device@3.6-ext-impl.so
-vendor/lib64/camx.device@3.6-impl.so
-vendor/lib64/camx.device@3.7-impl.so
-vendor/lib64/camx.provider@2.4-external.so
-vendor/lib64/camx.provider@2.4-impl.so
-vendor/lib64/camx.provider@2.4-legacy.so
-vendor/lib64/camx.provider@2.5-external.so
-vendor/lib64/camx.provider@2.5-legacy.so
-vendor/lib64/camx.provider@2.6-legacy.so
-vendor/lib64/camx.provider@2.7-legacy.so
 vendor/lib64/libcamxcommonutils.so
 vendor/lib64/libcamxexternalformatutils.so
 vendor/lib64/libcamxfacialfeatures.so
@@ -130,7 +124,6 @@ vendor/lib64/libcamxfdalgo.so
 vendor/lib64/libcamxfdengine.so
 vendor/lib64/libcamxhwnodecontext.so
 vendor/lib64/libcamxifestriping.so
-vendor/lib64/libcamximageformatutils.so
 vendor/lib64/libcamxqsatalgo.so
 vendor/lib64/libcamxsettingsmanager.so
 vendor/lib64/libcamxstatscore.so
