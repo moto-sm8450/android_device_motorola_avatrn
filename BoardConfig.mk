@@ -22,10 +22,6 @@ include device/motorola/sm7435-common/BoardConfigCommon.mk
 # Bootloader
 TARGET_BOOTLOADER_BOARD_NAME := avatrn
 
-# Kernel
-TARGET_KERNEL_CONFIG += \
-	vendor/ext_config/moto-parrot-avatrn.config
-
 # Partitions
 BOARD_MOT_DP_GROUP_SIZE := 9038725120 # ( BOARD_SUPER_PARTITION_SIZE - 4MB )
 BOARD_SUPER_PARTITION_SIZE := 9042919424
