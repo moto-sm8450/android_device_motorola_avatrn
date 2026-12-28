@@ -139,16 +139,16 @@ on property:sys.boot_completed=1
 
 #change for Avatrn because the node changed
 on property:vendor.wifi.tethering=false
-    write /sys/module/qca6750/parameters/sar_mhs disabled
+    write /sys/module/qca_cld3_qca6750/parameters/sar_mhs disabled
 
 on property:vendor.wifi.tethering=true
-    write /sys/module/qca6750/parameters/sar_mhs enabled
+    write /sys/module/qca_cld3_qca6750/parameters/sar_mhs enabled
 
 on property:vendor.wifi.station=true
-    write /sys/module/qca6750/parameters/sar_sta enabled
+    write /sys/module/qca_cld3_qca6750/parameters/sar_sta enabled
 
 on property:vendor.wifi.station=false
-    write /sys/module/qca6750/parameters/sar_sta disabled
+    write /sys/module/qca_cld3_qca6750/parameters/sar_sta disabled
 
 on property:vendor.audio.hac_on=true
     write /data/vendor/radio/hac_on enabled
