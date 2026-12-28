@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<displayConfiguration>
+    <screenBrightnessMap>
+        <point>
+            <value>0.031496</value>
+            <nits>3</nits>
+        </point>
+        <point>
+            <value>0.098425</value>
+            <nits>7</nits>
+        </point>
+        <point>
+            <value>0.129921</value>
+            <nits>10</nits>
+        </point>
+        <point>
+            <value>0.200787</value>
+            <nits>24</nits>
+        </point>
+        <point>
+            <value>0.330709</value>
+            <nits>64</nits>
+        </point>
+        <point>
+            <value>0.370079</value>
+            <nits>82</nits>
+        </point>
+        <point>
+            <value>0.389764</value>
+            <nits>90</nits>
+        </point>
+        <point>
+            <value>0.417323</value>
+            <nits>105</nits>
+        </point>
+        <point>
+            <value>0.551181</value>
+            <nits>192</nits>
+        </point>
+        <point>
+            <value>0.783465</value>
+            <nits>412</nits>
+        </point>
+        <point>
+            <value>0.858268</value>
+            <nits>500</nits>
+        </point>
+        <point>
+            <value>0.897638</value>
+            <nits>700</nits>
+        </point>
+        <point>
+            <value>0.960630</value>
+            <nits>1000</nits>
+        </point>
+        <point>
+            <value>1.000000</value>
+            <nits>1200</nits>
+        </point>
+    </screenBrightnessMap>
+
+    <highBrightnessMode enabled="true">
+        <!-- Backlight level set by the panel's hbm-off command (0x0DBA of 0x0FFF), 500 nits -->
+        <transitionPoint>0.858268</transitionPoint>
+        <minimumLux>10000</minimumLux>
+        <timing>
+            <!-- Allow up to 5 minutes of HBM in any 30 minute window -->
+            <timeWindowSecs>1800</timeWindowSecs>
+            <timeMaxSecs>300</timeMaxSecs>
+            <timeMinSecs>60</timeMinSecs>
+        </timing>
+        <minimumHdrPercentOfScreen>0.1</minimumHdrPercentOfScreen>
+        <sdrHdrRatioMap>
+            <point>
+                <sdrNits>2.0</sdrNits>
+                <hdrRatio>8.0</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>500.0</sdrNits>
+                <hdrRatio>2.4</hdrRatio>
+            </point>
+        </sdrHdrRatioMap>
+    </highBrightnessMode>
+
+    <screenBrightnessRampFastDecrease>0.06</screenBrightnessRampFastDecrease>
+    <screenBrightnessRampFastIncrease>0.06</screenBrightnessRampFastIncrease>
+    <screenBrightnessRampSlowDecrease>0.04</screenBrightnessRampSlowDecrease>
+    <screenBrightnessRampSlowIncrease>0.04</screenBrightnessRampSlowIncrease>
+    <screenBrightnessRampIncreaseMaxMillis>3000</screenBrightnessRampIncreaseMaxMillis>
+    <screenBrightnessRampDecreaseMaxMillis>3000</screenBrightnessRampDecreaseMaxMillis>
+</displayConfiguration>
