@@ -19,12 +19,12 @@ vendor/etc/acdbdata/parrot_qrd/QRD_parrot_sku1_workspaceFileXml.qwsp
 vendor/firmware/aw882xx_acf.bin
 
 # Camera - from W1VAS36.62-22-16-1-18
-vendor/bin/hw/vendor.qti.camera.provider-service_64|f2566187feed4d735b9350aeb7290ad467359116
+vendor/bin/hw/vendor.qti.camera.provider-service_64|f2566187feed4d735b9350aeb7290ad467359116|34428df01a34036aeb9ce6dd257239368d52779c
 vendor/etc/init/vendor.qti.camera.provider-service_64.rc|531605853ca6718b3ed7e35fadc088dffa700e91
 vendor/etc/vintf/manifest/com.motorola.hardware.camera.postprocess-impl.xml|42da30a9ae8afa1e9ac40f551b58ce031e2b3167
 vendor/etc/vintf/manifest/vendor.qti.camera.provider.xml|a9c4f3de3f7d8b0841d75e2d1940dd5503c36892
 vendor/lib64/com.motorola.hardware.camera.postprocess-V1-ndk.so|a145ac4cf575327b2e9a173d8e9d4c60cf0c3136
-vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so|375be0299a65e1f6043cdf507f605ee8b94da103|3a177549b77165bbe7c9e5c1ab8afad1037a8c42
+vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so|375be0299a65e1f6043cdf507f605ee8b94da103|0396ea01bdab48eb8201ab23bee8ac600b733d7b
 
 # Camera
 vendor/lib64/camera/arcsoft_dc_calibration_u.bin
@@ -112,9 +112,9 @@ vendor/lib64/libvideoml.so
 vendor/lib64/libvidhance.so
 
 # Camera - camx - from W1VAS36.62-22-16-1-18
-vendor/lib64/camx.device-impl.so|ca5a84ecff4add9648667e08cc5aa68b345c8e97
-vendor/lib64/camx.provider-impl.so|01fc6010fdf5c14426d26c4145f51112c56c1ed9
-vendor/lib64/libcamximageformatutils.so|333718d47508dfccae684af7ee3e50f2d406df5b|88e7394cbb97b7f0291e4a079422bd264bf8bd76
+vendor/lib64/camx.device-impl.so|ca5a84ecff4add9648667e08cc5aa68b345c8e97|eb94db4d0f3c51d577c5a33f00e686bd87b48b86
+vendor/lib64/camx.provider-impl.so|01fc6010fdf5c14426d26c4145f51112c56c1ed9|34b6894a4b4056b35848d2ab3cc1e1630659c075
+vendor/lib64/libcamximageformatutils.so|333718d47508dfccae684af7ee3e50f2d406df5b|efb2ff60c5dcabf3c1c9bb281bc665f148b5326e
 
 # Camera - camx
 vendor/lib64/libcamxcommonutils.so
